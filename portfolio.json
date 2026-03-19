@@ -1,0 +1,6 @@
+{
+  "title": "Face Detection & Tracking",
+  "summary": "Captures face images via webcam and trains a custom TensorFlow/Keras model to perform real-time face detection. The model predicts both a confidence score and bounding box coordinates, enabling live face tracking through an OpenCV video stream.",
+  "tags": ["deep-learning", "computer-vision", "tensorflow", "keras", "opencv", "python", "jupyter"],
+  "demo": null
+}
